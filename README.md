@@ -10,13 +10,13 @@ I build practical, maintainable web apps and I love shipping real features.
 
 ### 🚀 Featured projects
 - **🌍 Translation Module (Django + React + PostgreSQL)** — database-driven i18n (DE/EN/FR), REST API, import script  
-  Repo: (coming soon)
+  Repo: https://github.com/justinliebenow/translation-module
 
 - **🟢 Status Monitoring Tool (Django + MySQL)** — service status + planned maintenance, admin workflow mindset  
-  Repo: (coming soon)
+  Repo: https://github.com/justinliebenow/status-monitoring
 
 - **☕ Java REST API (Spring Boot basics)** — clean CRUD, validation, tests  
-  Repo: (coming soon)
+  Repo: https://github.com/justinliebenow/java-rest-api
 
 ---
 
