@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hey — I'm Justin 👋
 
-<!--
-**justinliebenow/justinliebenow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IHK-certified **Software Developer (FIAE)** based in Germany.  
+I build practical, maintainable web apps and I love shipping real features.
 
-Here are some ideas to get you started:
+**Core stack:** React (TypeScript) • Django (Python) • PostgreSQL • REST APIs  
+**Also:** Java (backend fundamentals)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured projects
+- **🌍 Translation Module (Django + React + PostgreSQL)** — database-driven i18n (DE/EN/FR), REST API, import script  
+  Repo: (coming soon)
+
+- **🟢 Status Monitoring Tool (Django + MySQL)** — service status + planned maintenance, admin workflow mindset  
+  Repo: (coming soon)
+
+- **☕ Java REST API (Spring Boot basics)** — clean CRUD, validation, tests  
+  Repo: (coming soon)
+
+---
+
+### 🛠 Tech
+Frontend: React, TypeScript, Material UI, HTML & CSS  
+Backend: Django, Python, Java (Spring Boot basics), REST  
+DB: PostgreSQL, MySQL  
+Tools: Git, VS Code
+
+---
+
+### 🔎 Currently improving
+- Testing (pytest / React Testing Library / JUnit)
+- Clean architecture & API design
+- CI basics with GitHub Actions
+
+---
+
+### 🧠 Fun facts 
+- I like building things that feel “production-ready”
+- I enjoy structured documentation (so others can jump in fast)
+- Gym + coding keeps me balanced 😄
+
+---
+
+### 📫 Contact
+- Email: justinschley97@outlook.com
+
