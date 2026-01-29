@@ -1,4 +1,4 @@
-## Hey — I'm Justin 👋
+## Hey there 👋 I'm Justin
 
 IHK-certified **Software Developer (FIAE)** based in Germany.  
 I build practical, maintainable web apps and I love shipping real features.
